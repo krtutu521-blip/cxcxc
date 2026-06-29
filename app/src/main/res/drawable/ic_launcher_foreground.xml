@@ -1,0 +1,16 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Glowing Accent Terminal Green Shield Vector -->
+    <path
+        android:fillColor="#00FF66"
+        android:pathData="M54,20 C42,20 32,25 28,30 C28,55 42,75 54,88 C66,75 80,55 80,30 C76,25 66,20 54,20 Z" />
+    <path
+        android:fillColor="#0B0D10"
+        android:pathData="M54,26 C45,26 37,29.5 34,33 C34,53 45,70.5 54,81.5 C63,70.5 74,53 74,33 C71,29.5 63,26 54,26 Z" />
+    <path
+        android:fillColor="#00FF66"
+        android:pathData="M54,34 L44,48 L50,48 L46,62 L58,46 L52,46 Z" />
+</vector>

@@ -1,0 +1,6 @@
+{
+  "name": "App Analyzer",
+  "description": "A comprehensive Android app reverse engineering and code analysis tool powered by Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
